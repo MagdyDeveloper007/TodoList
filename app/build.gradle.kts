@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "developer007.magdy.TodoList"
+    namespace = "developer007.magdy.todolist"
     compileSdk {
         version = release(37)
     }

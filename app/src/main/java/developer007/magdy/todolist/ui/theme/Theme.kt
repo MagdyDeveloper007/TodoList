@@ -1,6 +1,5 @@
-package developer007.magdy.TodoList.ui.theme
+package developer007.magdy.todolist.ui.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme

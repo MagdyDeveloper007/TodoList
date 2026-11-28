@@ -1,4 +1,4 @@
-package developer007.magdy.TodoList.ui.theme
+package developer007.magdy.todolist.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
