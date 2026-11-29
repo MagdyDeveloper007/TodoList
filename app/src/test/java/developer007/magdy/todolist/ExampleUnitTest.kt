@@ -1,4 +1,4 @@
-package developer007.magdy.TodoList
+package developer007.magdy.todolist
 
 import org.junit.Test
 

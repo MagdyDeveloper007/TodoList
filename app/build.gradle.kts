@@ -4,13 +4,15 @@ plugins {
 }
 
 android {
-    namespace = "developer007.magdy.TodoList"
-    compileSdk = 35
+    namespace = "developer007.magdy.todolist"
+    compileSdk {
+        version = release(37)
+    }
 
     defaultConfig {
         applicationId = "developer007.magdy.TodoList"
         minSdk = 26
-        targetSdk = 35
+        targetSdk = 37
         versionCode = 1
         versionName = "1.0"
 

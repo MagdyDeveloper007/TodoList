@@ -1,4 +1,4 @@
-package developer007.magdy.TodoList
+package developer007.magdy.todolist
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -11,7 +11,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import developer007.magdy.TodoList.ui.theme.TodoListTheme
+import androidx.compose.ui.unit.dp
+import developer007.magdy.todolist.ui.theme.TodoListTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
