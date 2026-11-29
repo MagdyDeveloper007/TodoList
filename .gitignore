@@ -13,7 +13,19 @@ local.properties
 .idea/navEditor.xml
 .idea/assetWizardSettings.xml
 .idea/deploymentTargetSelector.xml
+.idea/appInsightsSettings.xml
+.idea/renderResources.xml
+.idea/usage.statistics.xml
+.idea/misc.xml
+.idea/gradle.xml
+.idea/AndroidProjectSystem.xml
+.idea/compiler.xml
+.idea/runConfigurations.xml
+.idea/vcs.xml
 *.iml
+
+# Kotlin
+.kotlin/
 
 # External native build
 .externalNativeBuild/
