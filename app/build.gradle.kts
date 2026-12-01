@@ -5,12 +5,12 @@ plugins {
 
 android {
     namespace = "developer007.magdy.todolist"
-    compileSdk = 35
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "developer007.magdy.TodoList"
         minSdk = 26
-        targetSdk = 35
+        targetSdk = 37
         versionCode = 1
         versionName = "1.0"
 
@@ -37,6 +37,7 @@ android {
 dependencies {
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
+    implementation(libs.androidx.compose.material)
     implementation(libs.androidx.compose.material3)
     implementation(libs.androidx.compose.ui)
     implementation(libs.androidx.compose.ui.graphics)
